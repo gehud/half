@@ -13,6 +13,9 @@ edition = "2021"
 rust-version = "1.81"
 exclude = [".git*", ".editorconfig", ".circleci"]
 
+[lib]
+crate-type = ["lib", "dylib"]
+
 [features]
 default = ["std"]
 std = ["alloc"]
